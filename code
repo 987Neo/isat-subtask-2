@@ -3,3 +3,21 @@
 #include <algorithm>
 #include <cstdlib>
 #include <ctime>
+using namespace std;
+
+// Function 1: Decimal to Binary
+string decimalToBinary(int num)
+{
+    if (num == 0)
+        return "0";
+
+    string binary = "";
+
+    while (num > 0)
+    {
+        binary = char((num % 2) + '0') + binary;
+        num /= 2;
+    }
+
+    return binary;
+}
