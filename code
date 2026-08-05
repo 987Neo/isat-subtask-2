@@ -52,3 +52,31 @@ string decimalToHexadecimal(int num)
 
     return hex;
 }
+// Function 4: Hexadecimal to Decimal
+int hexadecimalToDecimal(string hex)
+{
+    int decimal = 0;
+
+    for (char c : hex)
+    {
+        decimal *= 16;
+
+        if (c >= '0' && c <= '9')
+            decimal += c - '0';
+        else if (c >= 'A' && c <= 'F')
+            decimal += c - 'A' + 10;
+        else if (c >= 'a' && c <= 'f')
+            decimal += c - 'a' + 10;
+    }
+
+    return decimal;
+}
+
+int main()
+{
+    srand(time(0));
+
+    int choice;
+
+    do
+    {
