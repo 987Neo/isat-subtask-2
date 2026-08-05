@@ -80,3 +80,16 @@ int main()
 
     do
     {
+        cout << "\n========== NUMBER CONVERTER ==========\n";
+        cout << "1. Convert Decimal to Binary\n";
+        cout << "2. Convert Binary to Decimal\n";
+        cout << "3. Convert Decimal to Hexadecimal\n";
+        cout << "4. Convert Hexadecimal to Decimal\n";
+        cout << "5. Demo (Random Number to Binary)\n";
+        cout << "6. Exit\n";
+        cout << "======================================\n";
+        cout << "Enter your choice: ";
+        cin >> choice;
+
+        switch (choice)
+        {
