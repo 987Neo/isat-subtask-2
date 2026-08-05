@@ -21,3 +21,34 @@ string decimalToBinary(int num)
 
     return binary;
 }
+// Function 2: Binary to Decimal
+int binaryToDecimal(string binary)
+{
+    int decimal = 0;
+
+    for (char bit : binary)
+    {
+        decimal *= 2;
+        decimal += bit - '0';
+    }
+
+    return decimal;
+}
+
+// Function 3: Decimal to Hexadecimal
+string decimalToHexadecimal(int num)
+{
+    if (num == 0)
+        return "0";
+
+    string hex = "";
+    string digits = "0123456789ABCDEF";
+
+    while (num > 0)
+    {
+        hex = digits[num % 16] + hex;
+        num /= 16;
+    }
+
+    return hex;
+}
