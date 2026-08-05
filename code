@@ -112,4 +112,46 @@ int main()
             cout << "Decimal = " << binaryToDecimal(binary) << endl;
             break;
         }
+case 3:
+        {
+            int decimal;
+            cout << "Enter a decimal number: ";
+            cin >> decimal;
+
+            cout << "Hexadecimal = " << decimalToHexadecimal(decimal) << endl;
+            break;
+        }
+
+        case 4:
+        {
+            string hex;
+            cout << "Enter a hexadecimal number: ";
+            cin >> hex;
+
+            cout << "Decimal = " << hexadecimalToDecimal(hex) << endl;
+            break;
+        }
+
+        case 5:
+        {
+            int randomNumber = rand() % 100;
+
+            cout << "\nDemo\n";
+            cout << "Random Number: " << randomNumber << endl;
+            cout << "Binary: " << decimalToBinary(randomNumber) << endl;
+            break;
+        }
+
+        case 6:
+            cout << "Exiting program...\n";
+            break;
+
+        default:
+            cout << "Invalid choice. Please try again.\n";
+        }
+
+    } while (choice != 6);
+
+    return 0;
+}
 
